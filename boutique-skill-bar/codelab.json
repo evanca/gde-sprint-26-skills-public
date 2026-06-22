@@ -1,0 +1,33 @@
+{
+  "environment": "web",
+  "format": "html",
+  "prefix": "https://storage.googleapis.com",
+  "mainga": "UA-49880327-14",
+  "updated": "2026-06-22T16:05:45+03:00",
+  "id": "boutique-skill-bar",
+  "duration": 35,
+  "title": "Package Ad-Hoc Expertise as a Directory-Based Skill",
+  "authors": "evanca",
+  "summary": "Write a directory-based SKILL.md skill that captures a repeatable task, then drive an Antigravity SDK agent that discovers it via skills_paths and activates it on demand to generate Flutter widget tests — portable, reusable expertise with no server and no ongoing runtime. Includes the Antigravity 2.0 app skill-creator flow as an alternative.",
+  "source": "codelab.md",
+  "theme": "",
+  "status": [
+    "published"
+  ],
+  "category": [
+    "antigravity",
+    "sdk",
+    "web"
+  ],
+  "tags": [
+    "antigravity-sdk",
+    "ephemeral-compute",
+    "flutter",
+    "skill-md",
+    "skills",
+    "skills-paths",
+    "web"
+  ],
+  "feedback": "https://github.com/evanca/gde-sprint-26-skills-public/issues",
+  "url": "boutique-skill-bar"
+}
